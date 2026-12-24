@@ -91,3 +91,4 @@ This backend is configured for local development. The existing Netlify
 configuration serves the static frontend only; deploying the admin/API requires
 a Node.js host or a deliberate serverless deployment setup.
 "# cafe-courtyard" 
+"# cafe-courtyard" 
